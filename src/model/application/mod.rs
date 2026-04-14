@@ -170,8 +170,9 @@ pub struct TeamMember {
     /// The list of permissions of the member on the team.
     ///
     /// NOTE: Will always be "*" for now.
-    #[deprecated = "This field is not sent by the API anymore"]
-    pub permissions: Vec<String>,
+    #[serde(default)]                                                                                                                                                                                                                                                           
+    #[deprecated = "This field is not sent by the API anymore"]                                                                                                                                                                                                                 
+    pub permissions: Vec<String>,    
     /// The ID of the team they are a member of.
     pub team_id: GenericId,
     /// The user type of the team member.
